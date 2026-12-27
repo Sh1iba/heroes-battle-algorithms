@@ -11,7 +11,6 @@ public class SuitableForAttackUnitsFinderImpl implements SuitableForAttackUnitsF
 
     @Override
     public List<Unit> getSuitableUnits(List<List<Unit>> unitsByRow, boolean isLeftArmyTarget) {
-        // The game groups units by x, but units block each other at the same y.
         Unit[] front = new Unit[HEIGHT];
         for (List<Unit> row : unitsByRow) {
             for (Unit unit : row) {
